@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ranbeer Dada Official™</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        /* =========================
+           CORE STYLES (Height Reduced)
+        ========================= */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url("https://blogger.googleusercontent.com/img/a/AVvXsEg4iJPdwxPIwNvb-Ek-eaRWVA7YeJT5US6dJvF9Him4UTJNOkwo6PFw1crH4uNtJUvg6UhQ8pzDpfdkl6s-TQQB19Q16mKe6f-MxSnHUyJnfn8BVa3oUwGQDrxsbmxdJYbUBkkdYduH2MWqMcbC-XeedZNsWAch31OOp6OkRFMAoYr6SGNDBMAnw0UifDw");
+            background-size: cover;
+            background-position: center;
+            color: white;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden; /* No scroll */
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-width: 400px;
+            width: 90%;
+            background: rgba(255, 255, 255, 0.08);
+            padding: 25px 20px;
+            border-radius: 25px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .heading {
+            font-size: 2.2rem;
+            font-weight: 800;
+            background: linear-gradient(to right, #fff, #ffd700, #fff);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shine 3s linear infinite;
+        }
+
+        @keyframes shine {
+            to { background-position: 200% center; }
+        }
+
+        .subheading {
+            font-weight: 600;
+            font-size: 0.85rem;
+            color: #00ffcc;
+            letter-spacing: 1.5px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        /* =========================
+           ENHANCED COUNTDOWN
+        ========================= */
+        .counter-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        .timer-box {
+            background: #ffd700;
+            color: #000;
+            padding: 5px 15px;
+            border-radius: 8px;
+            font-size: 1.8rem;
+            font-weight: 800;
+            box-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+            min-width: 65px;
+            text-align: center;
+        }
+
+        .timer-label {
+            font-size: 0.7rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-align: left;
+            line-height: 1.2;
+        }
+
+        /* =========================
+           PROFILE IMAGE
+        ========================= */
+        .profile-img {
+            border-radius: 50%;
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border: 3px solid #fff;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+            margin-bottom: 20px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+
+        /* =========================
+           BUTTON & FOOTER
+        ========================= */
+        .btn {
+            background: linear-gradient(45deg, #00c6ff, #0072ff, #00c6ff);
+            background-size: 200% auto;
+            color: white;
+            padding: 14px 35px;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 700;
+            text-decoration: none;
+            cursor: pointer;
+            border: none;
+            margin-bottom: 15px;
+            transition: 0.4s;
+            box-shadow: 0 5px 15px rgba(0, 114, 255, 0.4);
+            animation: pulse-glow 2s infinite;
+        }
+
+        @keyframes pulse-glow {
+            0% { box-shadow: 0 0 0 0 rgba(0, 198, 255, 0.7); }
+            70% { box-shadow: 0 0 0 12px rgba(0, 198, 255, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(0, 198, 255, 0); }
+        }
+
+        .footer-text {
+            font-size: 0.75rem;
+            opacity: 0.8;
+            margin-bottom: 2px;
+        }
+
+        .highlight {
+            color: #ffd700;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="heading">Ranbeer Dada</h1>
+        <p class="subheading">#1 Betting Source 🔥</p>
+
+        <div class="counter-wrapper">
+            <div class="timer-box" id="countdown">60</div>
+            <div class="timer-label">SECONDS<br>REMAINING</div>
+        </div>
+
+        <img src="ranbeerdada.jpg" alt="Ranbeer Dada" class="profile-img">
+
+        <a href="https://t.me/+SYpnNny5ezlmNGI1" target="_blank" class="btn">JOIN TELEGRAM FREE</a>
+
+        <p class="footer-text">Expert Analytics & Daily Wins</p>
+        <p class="footer-text">Join <span class="highlight">10K+</span> members winning! 💹</p>
+    </div>
+
+    <script>
+        let remainingSeconds = 60;
+        const countdownElement = document.getElementById("countdown");
+
+        function updateCountdown() {
+            countdownElement.innerHTML = remainingSeconds < 10 ? `0${remainingSeconds}` : remainingSeconds;
+            remainingSeconds -= 1;
+            if (remainingSeconds < 0) {
+                remainingSeconds = 60;
+            }
+        }
+        
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+    </script>
+</body>
+
+</html>
